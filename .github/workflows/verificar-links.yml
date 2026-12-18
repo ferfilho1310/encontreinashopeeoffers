@@ -1,0 +1,26 @@
+# Confere se os links de afiliado dos JSONs ainda funcionam (só relatório).
+# Rode em Actions → "Verificar links" → Run workflow. Também roda toda segunda-feira.
+name: Verificar links
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 11 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verificar links de afiliado
+        run: python scripts/verificar_links.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: relatorio-links
+          path: relatorio_links.json
