@@ -4,8 +4,9 @@ Confere se os links de afiliado de offers.json e cupons.json ainda funcionam.
 
 Segue os redirecionamentos de cada link curto (s.shopee.com.br) sem abrir a página
 do produto e classifica:
-  OK        o link leva a um produto (ou, no caso de cupons, a uma página da Shopee);
-  QUEBRADO  o link não existe mais (404/410) ou cai na página inicial/erro.
+  OK          o link leva a um produto (ou, no caso de cupons, a uma página da Shopee);
+  QUEBRADO    a Shopee manda para a página de erro (shope.ee/error_page) ou responde 404/410;
+  INDEFINIDO  a Shopee não redirecionou (costuma ser bloqueio de robô): confira à mão.
 Só gera o relatório: não altera os JSONs.
 """
 from __future__ import annotations
@@ -21,7 +22,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ofertas import parse_ids  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-USER_AGENT = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/131 Mobile Safari/537.36"
+# Sem cara de navegador: assim a Shopee responde com o redirecionamento (302) em vez de uma página de JavaScript.
+USER_AGENT = "curl/8.5.0"
 
 
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -54,15 +56,17 @@ def classify(link: str, kind: str) -> tuple[str, str]:
         final, status = follow(link)
     except Exception as error:  # noqa: BLE001
         return "ERRO", str(error)
-    path = urllib.parse.urlparse(final).path.rstrip("/")
+    host = urllib.parse.urlparse(final).netloc
+    if final == link:
+        return "INDEFINIDO", f"sem redirecionamento (HTTP {status})"
+    if host.endswith("shope.ee") or "error" in final:
+        return "QUEBRADO", final[:120]
     if status in (404, 410):
         return "QUEBRADO", f"HTTP {status}"
     if kind == "oferta":
         ids = parse_ids(final)
         return ("OK", f"shop={ids[0]} item={ids[1]}") if ids else ("QUEBRADO", final[:120])
-    if "shopee.com.br" in final and path not in ("", "/verify/traffic/error"):
-        return "OK", final[:120]
-    return "QUEBRADO", final[:120]
+    return ("OK", final[:120]) if host.endswith("shopee.com.br") else ("QUEBRADO", final[:120])
 
 
 def main() -> int:
