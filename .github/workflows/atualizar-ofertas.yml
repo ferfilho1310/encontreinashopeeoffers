@@ -1,0 +1,73 @@
+# Atualiza as ofertas automaticamente:
+#  1) links novos em novas_ofertas.txt viram ofertas (título, preço e imagem pela API de afiliados);
+#  2) toda imagem que ainda não está no repositório é baixada, convertida e hospedada aqui.
+# Roda sozinha a cada commit nesses arquivos e pode ser disparada à mão em
+# Actions → "Atualizar ofertas" → Run workflow.
+name: Atualizar ofertas
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - novas_ofertas.txt
+      - offers.json
+      - cupons.json
+      - images/inbox/**
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-ofertas
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar Pillow
+        run: pip install pillow==11.*
+
+      - name: Validar JSONs
+        run: |
+          python -c "import json; json.load(open('offers.json', encoding='utf-8')); json.load(open('cupons.json', encoding='utf-8'))"
+
+      - name: Criar ofertas a partir dos links de afiliado
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
+        run: python scripts/ofertas.py
+
+      - name: Baixar e converter imagens
+        run: python scripts/imagens.py baixar
+
+      - name: Publicar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A offers.json cupons.json images
+          [ -f novas_ofertas.txt ] && git add novas_ofertas.txt
+
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+
+          # 1º commit: ofertas novas e imagens. O SHA dele entra no link do jsDelivr.
+          git commit -m "Ofertas: novos itens e imagens"
+          SHA=$(git rev-parse HEAD)
+
+          # 2º commit: JSONs apontando para as imagens daquele commit.
+          if [ -f images/.pendentes.json ]; then
+            python scripts/imagens.py reescrever --ref "$SHA"
+            git add -A offers.json cupons.json images
+            git commit -m "Ofertas: links das imagens no GitHub"
+          fi
+          git push
