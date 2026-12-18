@@ -1,58 +1,156 @@
 [
   {
     "id": "1",
-    "title": "5% OFF em compras acima de R$ 30 usando cupom Shopee para novos usuários",
-    "cupom": "CUP0N0MIAUGUSTPB",
+    "title": "R$15 OFF para compras acima de R$69 · exclusivo",
+    "cupom": "CUP0N0M1A0606PB",
     "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
-    "linkCupom": "https://s.shopee.com.br/2Vi0WCPbZ9"
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
   },
   {
     "id": "2",
-    "title": "R$7 OFF na Shopee para compras acima de R$40 para novos usuários",
-    "cupom": "CUPONOMI45OFFPB",
+    "title": "R$20 OFF para compras acima de R$89 · exclusivo",
+    "cupom": "CUP0N0M1A1706PB",
     "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
-    "linkCupom": "https://s.shopee.com.br/2Vi0WCPbZ9"
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
   },
-   {
+  {
     "id": "3",
-    "title": "5% OFF na Shopee para Roupas Masculinas, Bolsas Masculinas, Viagem e Bagagem, Sapatos Masculinos e Esportes e Lazer, Computadores e Acessórios e Jogos e Consoles",
-    "cupom": "CUPONOMIAMM5PB",
-    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/ChatGPT%20Image%201%20de%20set.%20de%202025%2C%2022_57_17.png?alt=media&token=15aee63d-4695-40b3-8533-71e6e2719655",
-    "linkCupom": "https://s.shopee.com.br/2Vi0X9jlkQ"
+    "title": "R$30 OFF para compras acima de R$100",
+    "cupom": "CUP0N0MIA70707SHOPB",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
   },
-   {
+  {
     "id": "4",
-    "title": "R$10 OFF com cupom exclusivo Shopee para compras acima de R$50",
-    "cupom": "CUP0N0MIA77PB",
+    "title": "R$10 OFF para compras acima de R$70 · exclusivo",
+    "cupom": "CUP0N0MI408PB",
     "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
-    "linkCupom": "https://s.shopee.com.br/4fmV8gpXRl"
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
   },
-   {
+  {
     "id": "5",
-    "title": "Cupons todo dia de até 50% OFF - Não perca",
-    "cupom": " - ",
+    "title": "R$25 OFF para compras acima de R$149 · exclusivo",
+    "cupom": "CUP0N0M1A0808PB",
     "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
-    "linkCupom": "https://s.shopee.com.br/2Vi0YvRBR4"
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
   },
   {
     "id": "6",
-    "title": "Cupo de desconto de R$ 20 em compras acima de R$ 70",
-    "cupom": "SUP3RDESC0NT0SHO22",
+    "title": "R$30 OFF para compras acima de R$100 · exclusivo",
+    "cupom": "CUP0N0M1A0909PB",
     "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
-    "linkCupom": "https://s.shopee.com.br/9zo951ORFj"
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
   },
   {
     "id": "7",
-    "title": "Cupom de R$20 de desconto em compras acima de R$50",
-    "cupom": "CUP0N0MIA1503PB",
+    "title": "R$15 OFF para compras acima de R$65 · exclusivo",
+    "cupom": "CUP0N0M1A2608PB",
     "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
     "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
   },
   {
     "id": "8",
-    "title": "Cupom de desconto de R$7 em compras acima de R$40",
-    "cupom": "CUPONOMI45OFFPB",
+    "title": "R$10 OFF para compras acima de R$89",
+    "cupom": "CUPOM10",
     "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
     "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "9",
+    "title": "R$20 OFF em compras acima de R$110",
+    "cupom": "CUP0N0M1A1010PB",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "10",
+    "title": "R$35 OFF em compras acima de R$175",
+    "cupom": "99N4SH0",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "11",
+    "title": "R$10 OFF para compras acima de R$50 · exclusivo",
+    "cupom": "CUP0N0M1A2309PB",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "12",
+    "title": "R$15 OFF em compras acima de R$75",
+    "cupom": "CUP0N0M1A2810PB",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "13",
+    "title": "R$30 OFF para compras acima de R$100 · exclusivo",
+    "cupom": "CUP0N0M1A1111PB",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "14",
+    "title": "10% OFF em compras a partir de R$59",
+    "cupom": "OFERTAS10",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "15",
+    "title": "R$80 OFF para compras acima de R$549 em itens selecionados de Automotivo",
+    "cupom": "CUPOM80",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "16",
+    "title": "40% OFF em produtos selecionados (consulte o regulamento)",
+    "cupom": "CHOICE40",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "17",
+    "title": "R$70 OFF em compras acima de R$399",
+    "cupom": "70D3D3SC0NT0",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "18",
+    "title": "R$40 OFF em compras acima de R$199",
+    "cupom": "40OFFD4SH0",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "19",
+    "title": "30% OFF — desconto limitado a R$45 em compras acima de R$149",
+    "cupom": "CUPONOMIA1212PB",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "20",
+    "title": "R$10 OFF em compras acima de R$40 · exclusivo",
+    "cupom": "CUPONOMIABF10PB",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "21",
+    "title": "20% OFF — desconto limitado a R$5 em compras acima de R$25 · exclusivo",
+    "cupom": "CUPONOMIA20OFFPB",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/7V6rkRMbnj"
+  },
+  {
+    "id": "22",
+    "title": "Cupons todo dia de até 50% OFF - Não perca",
+    "cupom": " - ",
+    "imageCupom": "https://firebasestorage.googleapis.com/v0/b/encontrei-na-shoppe.appspot.com/o/shopee.png?alt=media&token=6e73d266-2ec9-4af8-9220-9233a55ae292",
+    "linkCupom": "https://s.shopee.com.br/2Vi0YvRBR4"
   }
 ]
