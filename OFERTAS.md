@@ -44,3 +44,26 @@ ou envie a foto por `images/inbox/`.
 
 Depois de cada execução, atualize a página (ou dê `git pull`) antes de editar de novo,
 porque a Action faz commits no repositório.
+
+## 3. Push automático de novidades
+
+Depois de publicar, a Action compara o `offers.json` e o `cupons.json` com os de antes
+do push. Se entrou oferta ou cupom novo, ela manda **um** push para o tópico
+`novidades`, que o app assina ao abrir:
+
+- 1 oferta nova: nome, preço e foto do produto; tocar abre a oferta;
+- várias ofertas ou cupons: um resumo, por exemplo "🔥 15 novos achadinhos chegaram!".
+
+Para publicar sem avisar ninguém, ponha `[sem push]` na mensagem do commit.
+
+### Configuração (uma vez só)
+
+1. No [console do Firebase](https://console.firebase.google.com/), abra o projeto do app →
+   engrenagem → **Configurações do projeto** → **Contas de serviço** →
+   **Gerar nova chave privada**. Baixa um arquivo `.json`.
+2. Neste repositório, vá em **Settings → Secrets and variables → Actions → New repository secret**,
+   nome `FIREBASE_SERVICE_ACCOUNT`, e cole **o conteúdo inteiro** do arquivo.
+3. Apague o arquivo do computador depois. Nunca o coloque no repositório nem em conversas.
+
+Sem o segredo, a Action só mostra no log o push que mandaria.
+Só recebem o push as versões do app que assinam o tópico (a partir da 13.1).

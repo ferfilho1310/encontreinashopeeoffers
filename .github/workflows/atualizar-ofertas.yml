@@ -1,6 +1,7 @@
 # Atualiza as ofertas automaticamente:
 #  1) links novos em novas_ofertas.txt viram ofertas (título, preço e imagem pela API de afiliados);
-#  2) toda imagem que ainda não está no repositório é baixada, convertida e hospedada aqui.
+#  2) toda imagem que ainda não está no repositório é baixada, convertida e hospedada aqui;
+#  3) se entrou oferta ou cupom novo, manda um push para quem tem o app.
 # Roda sozinha a cada commit nesses arquivos e pode ser disparada à mão em
 # Actions → "Atualizar ofertas" → Run workflow.
 name: Atualizar ofertas
@@ -27,6 +28,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # o push de novidades compara com o commit de antes
 
       - uses: actions/setup-python@v5
         with:
@@ -71,3 +74,13 @@ jobs:
             git commit -m "Ofertas: links das imagens no GitHub"
           fi
           git push
+
+      # Push para quem tem o app quando entram ofertas ou cupons novos.
+      # Para não avisar, ponha [sem push] na mensagem do commit.
+      - name: Avisar no celular (push)
+        if: github.event_name == 'push' && !contains(github.event.head_commit.message, '[sem push]')
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          pip install "google-auth==2.*" "requests==2.*"
+          python scripts/notificar.py --base "${{ github.event.before }}"
