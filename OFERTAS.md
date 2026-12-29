@@ -67,3 +67,11 @@ Para publicar sem avisar ninguém, ponha `[sem push]` na mensagem do commit.
 
 Sem o segredo, a Action só mostra no log o push que mandaria.
 Só recebem o push as versões do app que assinam o tópico (a partir da 13.1).
+
+## 4. Conferência diária de preços
+
+A Action **Conferir preços** (`.github/workflows/conferir-precos.yml`) roda todo dia por
+volta das 6h20 (Brasília), consulta a API da Shopee e atualiza o `offerPrice` do que mudou,
+sem mandar push. Mudanças acima do dobro ou abaixo da metade não são aplicadas: aparecem no
+resumo da execução para você conferir. Usa os mesmos segredos `SHOPEE_APP_ID` e
+`SHOPEE_APP_SECRET` da seção 1; sem eles, não faz nada.
